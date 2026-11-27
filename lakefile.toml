@@ -1,0 +1,12 @@
+name = "coprime_graph_mertens_nullity_lean"
+version = "0.1.0"
+defaultTargets = ["CoprimeGraph_MertensNullity"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "348837d3aa976624060d7c35c183fff587c5a24a"
+
+[[lean_lib]]
+name = "CoprimeGraph_MertensNullity"
+roots = ["CoprimeGraph_MertensNullity"]

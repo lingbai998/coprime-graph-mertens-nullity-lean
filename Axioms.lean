@@ -1,0 +1,6 @@
+import CoprimeGraph_MertensNullity
+
+#print axioms CoprimeGraphMertens.loopedCoprimeMatrix_finrank_ker
+#print axioms CoprimeGraphMertens.coprimeMatrix_finrank_ker
+#print axioms CoprimeGraphMertens.coprimeMatrix_ne_nonsquarefreeCount_of_mertens_eq_one
+#print axioms CoprimeGraphMertens.coprimeMatrix_counterexample_one
